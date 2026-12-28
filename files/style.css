@@ -101,3 +101,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 32px}footer span{margin-inline
   .get li{grid-template-columns:1fr auto}.get li span{grid-column:1/-1;grid-row:2}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.signin{min-height:100vh;display:grid;place-items:center;padding:24px;text-align:center;background:radial-gradient(900px 620px at 4% 0,#6a5be8,transparent 72%),radial-gradient(900px 700px at 100% 6%,#2b8fb8,transparent 72%),#2b59ab}
+.signin main{max-width:30em}.signin img{margin:0 auto 18px;border-radius:18px}.signin h1{font-size:34px;margin-bottom:12px}
+.signin [hidden]{display:none}
